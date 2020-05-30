@@ -33,7 +33,7 @@ cd boost_VERSION
 ./bootstrap.sh --prefix=/usr/local
 #./b2 stage toolset=gcc cxxflags=-std=gnu++11 threading=multi link=shared
 ./b2 stage toolset=gcc cxxflags="-std=gnu++11 -O2" threading=multi link=shared variant=release  --build-dir=build --stage-dir=stage
-sudo ./b2 install toolset=gcc cxxflags=-std=gnu++11 threading=multi link=shared
+sudo ./b2 install toolset=gcc cxxflags=-std=gnu++11 threading=multi link=shared --build-dir=build --stage-dir=stage
 Configure
 
 Configure Nginx
